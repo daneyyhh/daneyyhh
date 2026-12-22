@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+<rect width="1000" height="360" rx="24" fill="#10182e"/>
+<rect x="40" y="50" width="220" height="150" fill="#0a1020" stroke="#3a4a6b" stroke-width="6"/>
+<rect x="145" y="50" width="8" height="150" fill="#3a4a6b"/><rect x="40" y="120" width="220" height="8" fill="#3a4a6b"/>
+<circle cx="215" cy="85" r="16" fill="#f5e9b8"/><rect x="70" y="80" width="50" height="14" fill="#7d8fb3"/><rect x="90" y="140" width="60" height="14" fill="#7d8fb3"/>
+<rect x="330" y="35" width="340" height="46" fill="#f3ead3"/><text x="500" y="68" text-anchor="middle" font-family="monospace" font-size="30" font-weight="bold" fill="#1d211a">REUBEN BINU GEORGE</text>
+<rect x="370" y="100" width="260" height="140" fill="#0d2b1f" stroke="#4a5a7a" stroke-width="6"/>
+<text x="385" y="130" font-family="monospace" font-size="16" fill="#57e389">nexora: feat(cart) checkout</text>
+<text x="385" y="155" font-family="monospace" font-size="16" fill="#57e389">erp: fix(roles) student portal</text>
+<text x="385" y="180" font-family="monospace" font-size="16" fill="#57e389">job-agent: feat(score) match</text>
+<text x="385" y="205" font-family="monospace" font-size="16" fill="#f5e9b8">$ git push origin main</text>
+<rect x="300" y="260" width="400" height="16" fill="#8a5a33"/><rect x="330" y="276" width="16" height="60" fill="#6e4525"/><rect x="650" y="276" width="16" height="60" fill="#6e4525"/>
+<rect x="760" y="120" width="200" height="12" fill="#8a5a33"/>
+<rect x="775" y="75" width="28" height="45" fill="#2f7de1"/><rect x="810" y="75" width="28" height="45" fill="#f2c94c"/><rect x="845" y="75" width="28" height="45" fill="#57e389"/><rect x="880" y="75" width="28" height="45" fill="#e15757"/>
+<text x="775" y="105" font-family="monospace" font-size="13" fill="#fff">JS</text><text x="850" y="105" font-family="monospace" font-size="13" fill="#123">N</text>
+<rect x="760" y="210" width="200" height="12" fill="#8a5a33"/><text x="880" y="205" font-family="monospace" font-size="22" fill="#f2c94c">★★★</text>
+<circle cx="905" cy="60" r="26" fill="#f3ead3"/><path d="M905 60 L905 42 M905 60 L918 68" stroke="#1d211a" stroke-width="4"/>
+<rect x="95" y="265" width="55" height="45" fill="#c96f3b"/><path d="M122 265 V220 M122 235 H95 M122 235 H150 M95 220 V200 M150 220 V200" stroke="#57e389" stroke-width="10" fill="none"/>
+<rect y="335" width="1000" height="25" fill="#5a3a22"/>
+<ellipse cx="815" cy="325" rx="55" ry="16" fill="#f0a24a"/><circle cx="865" cy="315" r="16" fill="#f0a24a"/>
+<text x="40" y="30" font-family="monospace" font-size="16" fill="#9fb3d9">Alappuzha, Kerala · full-stack · game dev</text>
+</svg>
